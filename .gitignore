@@ -1,0 +1,23 @@
+# python cache
+__pycache__/
+*.pyc
+
+# build / packaging
+build/
+dist/
+*.spec
+
+# sensitive / data
+data/
+*.db
+*.aesjson
+*.encjson
+*.pdf
+
+# virtual envs
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
