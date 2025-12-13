@@ -1,1 +1,17 @@
-cryptography
+# Core encryption for vault (Fernet)
+cryptography>=41.0.0
+
+# AES-256 encryption for JSON export (mobile support)
+pycryptodome>=3.20.0
+
+# GUI (comes with Python, listed for clarity)
+tk
+
+# PDF generation
+reportlab>=4.0.0
+
+# PDF encryption (AES-256)
+pikepdf>=8.0.0
+
+# Clipboard support
+pyperclip>=1.8.2
